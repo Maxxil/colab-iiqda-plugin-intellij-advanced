@@ -1,0 +1,1 @@
+rootProject.name = "colab-iiqda-plugin-intellij-advanced"
